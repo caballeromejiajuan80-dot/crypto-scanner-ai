@@ -1,0 +1,1051 @@
+﻿Fecha,Coin,Precio,RSI,Score,Persistencia,Delta,Estado,Señales
+2026-05-22 14:13:45.758073,USDC/USDT,1.0008,63.46,82,1,0,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Consolidando 👀
+2026-05-22 14:13:46.525167,BTC/USDT,75972.89,28.05,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:13:47.269849,ETH/USDT,2073.62,28.91,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:13:49.060001,SOL/USDT,84.95,34.76,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:13:50.128922,USD1/USDT,1.0005,44.16,35,0,0,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Consolidando 👀 | [1h] MACD Bullish | [4h] Sobre EMA50
+2026-05-22 14:13:50.877459,NEAR/USDT,2.105,49.87,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:13:51.952068,ZEC/USDT,604.74,22.86,-3,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:13:53.056821,XRP/USDT,1.34,30.69,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:13:53.809070,SUI/USDT,1.0612,34.97,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 14:13:54.920243,BNB/USDT,653.77,44.78,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:13:55.675131,ONDO/USDT,0.3949,37.45,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:13:56.449028,EDEN/USDT,0.1147,42.1,15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:13:57.197132,EUR/USDT,1.1614,46.9,23,0,0,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [1h] MACD Bullish | [1h] Consolidando 👀 | [4h] MACD Bullish | [4h] Consolidando 👀
+2026-05-22 14:13:57.950540,DOGE/USDT,0.1038,37.54,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:13:58.717664,WLD/USDT,0.277,47.1,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:13:59.459922,SAHARA/USDT,0.0341,45.39,12,0,0,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish | [15m] Consolidando 👀
+2026-05-22 14:14:00.533560,TRX/USDT,0.3628,47.8,42,0,0,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀 | [4h] RSI Bullish
+2026-05-22 14:14:01.272449,ALLO/USDT,0.0984,60.14,65,0,0,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish | [1h] Sobre EMA20
+2026-05-22 14:14:02.017578,RLUSD/USDT,1.0012,55.53,75,1,0,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Explosión de Volumen | [15m] Tendencia Alcista | [1h] RSI Bullish
+2026-05-22 14:14:02.773190,TAO/USDT,271.2,36.35,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Explosión de Volumen | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:14:03.514540,ALT/USDT,0.0086,49.52,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:14:04.576750,GENIUS/USDT,0.6225,,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 14:14:05.426673,ADA/USDT,0.2453,34.73,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:14:06.353836,TON/USDT,1.899,27.37,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:14:07.472153,LINK/USDT,9.512,35.24,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:14:08.559764,FIDA/USDT,0.0357,40.04,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:14:09.311530,FET/USDT,0.202,44.46,17,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:14:10.075825,U/USDT,1.0007,42.7,20,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 14:14:10.846085,PENGU/USDT,0.0091,38.66,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:14:11.615193,INJ/USDT,5.27,50.9,35,0,0,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:14:12.368430,AVAX/USDT,9.243,33.3,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:14:13.135848,SPK/USDT,0.0279,27.56,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil | [4h] MACD Bullish
+2026-05-22 14:14:13.891710,ASTER/USDT,0.676,39.16,-2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 14:14:14.643936,ICP/USDT,2.536,40.55,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:14:15.385057,RENDER/USDT,1.887,35.0,-2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 14:14:16.138625,DASH/USDT,43.72,27.38,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 14:14:16.905063,PEPE/USDT,0.0,31.54,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:14:17.660882,LTC/USDT,53.28,34.22,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil | [4h] MACD Bullish
+2026-05-22 14:14:18.423106,DOT/USDT,1.284,41.05,13,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:14:19.185939,AAVE/USDT,86.01,34.56,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:14:19.925702,PROVE/USDT,0.282,37.32,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:14:20.666722,FDUSD/USDT,0.9984,29.62,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 14:14:21.432914,ENA/USDT,0.1022,33.4,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:14:22.193084,HBAR/USDT,0.0887,41.71,8,0,0,🔴 ❌ DÉBIL,[1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:14:22.941205,UNI/USDT,3.489,34.23,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 14:14:23.692671,VIRTUAL/USDT,0.7392,40.55,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:14:24.438574,UTK/USDT,0.008,45.84,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:14:25.191369,FIL/USDT,0.981,36.75,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:14:25.941636,PAXG/USDT,4504.77,44.25,8,0,0,🔴 ❌ DÉBIL,[15m] Volumen Alto | [4h] MACD Bullish
+2026-05-22 14:14:26.684220,LUNC/USDT,0.0001,44.0,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] MACD Bullish
+2026-05-22 14:14:27.422826,OPG/USDT,0.2287,,-8,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil
+2026-05-22 14:14:28.180378,XAUT/USDT,4501.19,43.18,8,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Explosión de Volumen | [4h] MACD Bullish
+2026-05-22 14:14:28.919825,ZBT/USDT,0.154,51.71,35,0,0,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA20
+2026-05-22 14:14:29.672213,APT/USDT,0.949,35.64,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:14:30.416009,LPT/USDT,2.136,43.06,18,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:14:31.198570,TIA/USDT,0.4244,41.8,18,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:14:31.935882,币安人生/USDT,0.4273,36.84,8,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:14:32.675731,XPL/USDT,0.0844,30.82,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:14:33.423779,JTO/USDT,0.492,36.92,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:14:34.173385,TRUMP/USDT,2.024,35.88,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:17:58.601111,USDC/USDT,1.0008,60.83,63,0,0,🟡 👀 VIGILAR,[15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish | [1h] Sobre EMA20
+2026-05-22 14:17:59.377469,BTC/USDT,75977.33,28.17,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:18:00.122047,ETH/USDT,2074.45,29.42,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:18:00.868670,USD1/USDT,1.0004,39.69,23,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [15m] Consolidando 👀 | [1h] RSI Débil | [1h] MACD Bullish | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:18:01.785969,SOL/USDT,84.92,34.4,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:18:02.538421,NEAR/USDT,2.102,49.52,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:18:03.298358,ZEC/USDT,604.06,22.63,-3,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:18:04.568633,XRP/USDT,1.3411,32.06,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:18:06.503231,SUI/USDT,1.0609,34.82,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 14:18:07.599720,BNB/USDT,653.61,44.48,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:18:08.358448,ONDO/USDT,0.3967,38.47,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:18:09.993352,EDEN/USDT,0.1161,42.8,15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:18:10.768059,EUR/USDT,1.1613,46.13,20,0,0,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [1h] MACD Bullish | [1h] Consolidando 👀 | [4h] MACD Bullish
+2026-05-22 14:18:11.539955,DOGE/USDT,0.1038,36.63,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:18:12.321936,WLD/USDT,0.2779,47.94,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:18:13.086204,SAHARA/USDT,0.0343,47.11,15,0,0,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Consolidando 👀
+2026-05-22 14:18:13.831275,TRX/USDT,0.3627,47.21,40,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [15m] Consolidando 👀 | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀 | [4h] RSI Bullish
+2026-05-22 14:18:14.576775,ALLO/USDT,0.0982,59.78,65,0,0,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish | [1h] Sobre EMA20
+2026-05-22 14:18:15.324745,RLUSD/USDT,1.0012,55.53,87,1,0,🟢 🔥 EXTREMO,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Explosión de Volumen | [15m] Tendencia Alcista
+2026-05-22 14:18:16.090905,TAO/USDT,271.6,36.75,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:18:16.830707,ALT/USDT,0.0087,49.77,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:18:17.567867,GENIUS/USDT,0.6187,,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 14:18:18.326043,ADA/USDT,0.2455,35.58,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:18:19.081067,TON/USDT,1.901,27.86,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:18:19.844688,LINK/USDT,9.507,34.84,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:18:20.630085,FIDA/USDT,0.0357,39.93,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:18:21.400249,FET/USDT,0.2018,44.17,13,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:18:22.154039,U/USDT,1.0007,42.7,20,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 14:18:22.931943,PENGU/USDT,0.0091,38.66,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:18:23.682084,INJ/USDT,5.269,50.85,35,0,0,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:18:24.431537,AVAX/USDT,9.24,32.94,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:18:25.181452,SPK/USDT,0.0279,28.31,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil | [4h] MACD Bullish
+2026-05-22 14:18:25.948049,ASTER/USDT,0.677,40.07,8,0,0,🔴 ❌ DÉBIL,[1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:18:26.690868,ICP/USDT,2.539,40.91,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:18:27.447782,RENDER/USDT,1.886,34.76,-2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 14:18:28.207270,DASH/USDT,43.72,27.38,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 14:18:28.959690,PEPE/USDT,0.0,31.54,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:18:29.719172,LTC/USDT,53.27,33.96,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil | [4h] MACD Bullish
+2026-05-22 14:18:30.467722,DOT/USDT,1.283,40.52,13,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:18:31.234441,AAVE/USDT,85.98,34.25,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:18:31.981696,PROVE/USDT,0.2824,37.72,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:18:32.746131,FDUSD/USDT,0.9985,35.43,-3,0,0,🔴 ❌ DÉBIL,[1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 14:18:33.513478,ENA/USDT,0.1023,33.95,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:18:34.267332,HBAR/USDT,0.0887,42.04,8,0,0,🔴 ❌ DÉBIL,[1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:18:35.008682,UNI/USDT,3.49,34.42,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 14:18:35.768406,VIRTUAL/USDT,0.7363,39.5,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:18:36.509057,UTK/USDT,0.008,45.84,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:18:37.252073,FIL/USDT,0.98,36.12,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:18:38.026471,PAXG/USDT,4504.78,44.25,3,0,0,🔴 ❌ DÉBIL,[4h] MACD Bullish
+2026-05-22 14:18:38.771924,LUNC/USDT,0.0001,44.2,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] MACD Bullish
+2026-05-22 14:18:39.836936,OPG/USDT,0.2279,,0,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish
+2026-05-22 14:18:40.573626,XAUT/USDT,4500.79,43.02,0,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [4h] MACD Bullish
+2026-05-22 14:18:41.322044,ZBT/USDT,0.1544,52.44,35,0,0,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA20
+2026-05-22 14:18:42.077526,APT/USDT,0.949,35.64,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:18:42.831961,LPT/USDT,2.138,43.45,18,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:18:43.596148,TIA/USDT,0.4248,42.18,18,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:18:44.358774,币安人生/USDT,0.4273,36.84,8,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:18:45.102408,XPL/USDT,0.0842,29.82,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:18:45.846980,JTO/USDT,0.4937,38.1,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:18:46.614211,TRUMP/USDT,2.026,36.5,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:45:52.900964,USDC/USDT,1.0008,62.19,73,1,0,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Consolidando 👀
+2026-05-22 14:45:53.656232,BTC/USDT,75904.56,26.17,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:45:54.417980,ETH/USDT,2070.62,26.98,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:45:55.187107,SOL/USDT,84.77,32.57,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:45:55.934366,USD1/USDT,1.0006,48.32,48,0,0,🔴 ❌ DÉBIL,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Consolidando 👀 | [1h] Sobre EMA20
+2026-05-22 14:45:56.694752,NEAR/USDT,2.09,48.16,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:45:57.445042,ZEC/USDT,598.16,20.81,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Volumen Alto | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:45:58.206212,XRP/USDT,1.3386,28.86,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:45:58.967279,SUI/USDT,1.0602,34.48,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 14:45:59.748266,BNB/USDT,652.36,42.06,13,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 14:46:00.511221,ONDO/USDT,0.3945,37.22,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:46:01.609222,EDEN/USDT,0.1134,41.44,15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:46:02.381476,EUR/USDT,1.1611,44.67,12,0,0,🔴 ❌ DÉBIL,[1h] MACD Bullish | [4h] MACD Bullish
+2026-05-22 14:46:03.143508,DOGE/USDT,0.1038,36.84,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:46:04.556081,WLD/USDT,0.2796,49.56,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:46:05.303291,SAHARA/USDT,0.0338,43.71,7,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [15m] Consolidando 👀
+2026-05-22 14:46:06.380610,TRX/USDT,0.3624,45.44,37,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀 | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 14:46:07.128010,ALLO/USDT,0.1002,63.18,70,1,0,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 14:46:08.215680,RLUSD/USDT,1.0011,50.99,47,0,0,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] Explosión de Volumen | [1h] Tendencia Alcista
+2026-05-22 14:46:09.301800,TAO/USDT,272.0,37.17,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:46:10.539895,ALT/USDT,0.0086,49.39,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:46:11.618687,GENIUS/USDT,0.6305,,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 14:46:12.705497,ADA/USDT,0.245,33.4,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:46:13.469194,TON/USDT,1.896,26.97,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:46:14.219498,LINK/USDT,9.498,34.13,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:46:14.971262,FIDA/USDT,0.0349,38.29,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:46:16.222589,FET/USDT,0.2016,43.91,13,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:46:16.982384,U/USDT,1.0007,42.7,20,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 14:46:17.741290,PENGU/USDT,0.0091,36.72,-2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 14:46:18.997571,INJ/USDT,5.306,52.69,40,0,0,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 14:46:19.736575,AVAX/USDT,9.232,31.95,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:46:20.492145,SPK/USDT,0.0279,29.32,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil | [4h] MACD Bullish
+2026-05-22 14:46:21.253432,ASTER/USDT,0.674,37.28,-2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 14:46:22.005020,RENDER/USDT,1.887,35.0,-2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 14:46:22.744017,ICP/USDT,2.528,39.89,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:46:23.496896,DASH/USDT,43.68,27.04,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 14:46:24.264113,PEPE/USDT,0.0,31.54,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:46:25.021801,LTC/USDT,53.17,32.22,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:46:25.765136,DOT/USDT,1.281,39.42,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:46:26.513610,AAVE/USDT,86.16,36.07,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:46:27.270234,FDUSD/USDT,0.9984,29.62,-3,0,0,🔴 ❌ DÉBIL,[1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 14:46:28.025722,ENA/USDT,0.1022,33.4,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:46:28.770573,PROVE/USDT,0.2822,37.52,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:46:29.519732,HBAR/USDT,0.0888,42.59,17,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:46:30.271618,UNI/USDT,3.49,34.42,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 14:46:31.021848,VIRTUAL/USDT,0.7389,40.43,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:46:31.782249,PAXG/USDT,4502.26,43.22,8,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Explosión de Volumen | [4h] MACD Bullish
+2026-05-22 14:46:32.523774,UTK/USDT,0.008,45.84,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:46:33.284118,FIL/USDT,0.981,36.75,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:46:34.045754,LUNC/USDT,0.0001,44.59,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] MACD Bullish
+2026-05-22 14:46:34.809361,XAUT/USDT,4498.5,42.12,8,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Explosión de Volumen | [4h] MACD Bullish
+2026-05-22 14:46:35.555904,OPG/USDT,0.2294,,0,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish
+2026-05-22 14:46:36.319573,APT/USDT,0.953,38.42,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Volumen Alto | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:46:37.083233,ZBT/USDT,0.1561,55.31,43,0,0,🔴 ❌ DÉBIL,[15m] Sobre EMA50 | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] MACD Bullish
+2026-05-22 14:46:37.825749,LPT/USDT,2.149,45.48,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:46:38.576629,TIA/USDT,0.4256,42.93,18,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:46:39.327678,币安人生/USDT,0.4269,36.43,5,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 14:46:40.076081,XPL/USDT,0.0844,30.82,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:46:40.833680,TRUMP/USDT,2.036,39.41,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:46:41.591914,JTO/USDT,0.4987,41.32,22,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:53:21.466131,USDC/USDT,1.0008,60.83,68,0,0,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 14:53:22.223017,BTC/USDT,76060.62,30.33,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:53:22.967249,ETH/USDT,2078.59,31.89,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:53:23.740679,SOL/USDT,85.05,35.92,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:53:24.492956,NEAR/USDT,2.103,49.63,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:53:25.563572,USD1/USDT,1.0005,46.73,43,0,0,🔴 ❌ DÉBIL,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Consolidando 👀 | [1h] MACD Bullish
+2026-05-22 14:53:26.319015,ZEC/USDT,600.04,21.36,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Volumen Alto | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:53:27.431178,XRP/USDT,1.3422,33.38,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:53:28.201657,SUI/USDT,1.0641,36.37,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 14:53:29.316583,BNB/USDT,653.34,43.96,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:53:30.093606,ONDO/USDT,0.3957,37.91,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:53:30.866322,EDEN/USDT,0.1122,40.82,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:53:31.961368,EUR/USDT,1.161,43.97,8,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] MACD Bullish | [4h] MACD Bullish
+2026-05-22 14:53:33.055542,DOGE/USDT,0.104,39.19,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:53:33.839444,WLD/USDT,0.2814,51.16,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:53:34.603225,SAHARA/USDT,0.0337,42.66,-2,0,0,🔴 ❌ DÉBIL,[15m] Consolidando 👀
+2026-05-22 14:53:35.690131,TRX/USDT,0.3625,45.97,37,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀 | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 14:53:36.939989,ALLO/USDT,0.0997,62.38,70,1,0,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 14:53:38.023176,RLUSD/USDT,1.0012,55.53,68,0,0,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish | [1h] Sobre EMA20
+2026-05-22 14:53:39.449548,TAO/USDT,274.0,40.4,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Volumen Alto | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:53:40.412139,ALT/USDT,0.0086,49.26,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:53:41.154387,GENIUS/USDT,0.6166,,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 14:53:42.406702,ADA/USDT,0.2457,36.41,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:53:43.156650,TON/USDT,1.902,28.21,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:53:44.399760,LINK/USDT,9.541,37.41,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:53:45.507865,FIDA/USDT,0.0344,37.26,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:53:46.262257,FET/USDT,0.2031,46.21,17,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:53:47.005150,U/USDT,1.0008,50.2,58,0,0,🔴 👀 VIGILAR,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Consolidando 👀 | [1h] Sobre EMA20
+2026-05-22 14:53:48.265572,PENGU/USDT,0.0091,37.41,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 14:53:49.528958,INJ/USDT,5.38,55.98,53,0,0,🔴 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20 | [1h] Sobre EMA50
+2026-05-22 14:53:50.613271,AVAX/USDT,9.256,34.84,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:53:51.692925,SPK/USDT,0.028,30.78,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil | [4h] MACD Bullish
+2026-05-22 14:53:53.112001,ASTER/USDT,0.677,40.07,17,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:53:53.879262,RENDER/USDT,1.896,37.03,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:53:54.973643,ICP/USDT,2.541,41.15,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:53:55.730272,DASH/USDT,43.76,27.87,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 14:53:56.516522,PEPE/USDT,0.0,31.54,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:53:57.781473,LTC/USDT,53.33,35.52,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil | [4h] MACD Bullish
+2026-05-22 14:53:58.878108,DOT/USDT,1.287,42.59,18,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:53:59.981184,AAVE/USDT,86.36,37.98,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:54:00.791447,FDUSD/USDT,0.9985,35.43,-3,0,0,🔴 ❌ DÉBIL,[1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 14:54:01.559212,ENA/USDT,0.1025,35.01,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:54:02.313620,PROVE/USDT,0.2849,40.14,13,0,0,🔴 ❌ DÉBIL,[1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:54:03.074508,HBAR/USDT,0.0889,44.46,23,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [15m] Consolidando 👀 | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Consolidando 👀
+2026-05-22 14:54:03.819296,UNI/USDT,3.502,36.62,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 14:54:04.564415,VIRTUAL/USDT,0.7434,42.3,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:54:05.338181,PAXG/USDT,4502.26,43.22,8,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Explosión de Volumen | [4h] MACD Bullish
+2026-05-22 14:54:06.080958,UTK/USDT,0.008,45.84,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:54:06.837088,FIL/USDT,0.985,39.14,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:54:07.921047,LUNC/USDT,0.0001,47.77,17,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] MACD Bullish
+2026-05-22 14:54:08.681901,XAUT/USDT,4498.43,42.09,8,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Explosión de Volumen | [4h] MACD Bullish
+2026-05-22 14:54:09.434852,OPG/USDT,0.229,,0,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish
+2026-05-22 14:54:10.225389,APT/USDT,0.956,40.36,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Volumen Alto | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:54:10.972727,ZBT/USDT,0.157,56.69,52,0,0,🔴 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20 | [1h] Sobre EMA50
+2026-05-22 14:54:11.711585,LPT/USDT,2.15,45.66,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:54:12.485071,TIA/USDT,0.4273,44.46,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:54:13.735455,币安人生/USDT,0.4285,38.35,12,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [15m] Consolidando 👀 | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:54:15.488854,BIO/USDT,0.0347,42.8,8,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Explosión de Volumen | [4h] MACD Bullish
+2026-05-22 14:54:17.085170,XPL/USDT,0.0846,32.18,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:54:17.854077,TRUMP/USDT,2.044,41.56,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:55:46.704534,USDC/USDT,1.0008,60.83,68,0,5,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 14:55:47.459878,BTC/USDT,76064.89,30.44,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:55:48.212995,ETH/USDT,2075.9,30.31,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:55:49.309644,SOL/USDT,85.02,35.57,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:55:50.154360,NEAR/USDT,2.102,49.52,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:55:50.904078,USD1/USDT,1.0005,40.87,27,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [15m] Consolidando 👀 | [1h] MACD Bullish | [4h] Sobre EMA50 | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 14:55:51.660953,ZEC/USDT,597.48,20.62,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Explosión de Volumen | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:55:52.421094,XRP/USDT,1.3422,33.38,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:55:53.507903,SUI/USDT,1.0643,36.46,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 14:55:54.280504,BNB/USDT,653.42,44.11,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:55:55.063024,ONDO/USDT,0.3941,36.99,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:55:55.839734,EDEN/USDT,0.1122,40.82,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:55:56.939649,EUR/USDT,1.1612,45.39,23,0,15,🔴 ❌ DÉBIL,[15m] Explosión de Volumen | [1h] MACD Bullish | [1h] Consolidando 👀 | [4h] MACD Bullish
+2026-05-22 14:55:57.690503,DOGE/USDT,0.1039,38.43,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:55:58.797708,WLD/USDT,0.2809,50.73,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:55:59.885182,SAHARA/USDT,0.0338,43.39,-2,0,0,🔴 ❌ DÉBIL,[15m] Consolidando 👀
+2026-05-22 14:56:00.959428,TRX/USDT,0.3625,45.97,37,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀 | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 14:56:02.036606,ALLO/USDT,0.1,62.86,70,3,0,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 14:56:02.843798,RLUSD/USDT,1.0011,50.99,47,0,0,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] Explosión de Volumen | [1h] Tendencia Alcista
+2026-05-22 14:56:03.635030,TAO/USDT,273.5,39.59,7,0,-3,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Volumen Alto | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:56:04.712508,ALT/USDT,0.0086,49.39,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:56:05.784237,GENIUS/USDT,0.6205,,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 14:56:07.392212,ADA/USDT,0.2454,35.16,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:56:08.406975,TON/USDT,1.897,27.1,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:56:09.176647,LINK/USDT,9.534,36.9,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:56:10.264936,FIDA/USDT,0.0347,37.86,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:56:11.355144,FET/USDT,0.2031,46.21,17,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:56:12.465324,U/USDT,1.0008,50.2,58,0,0,🔴 👀 VIGILAR,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Consolidando 👀 | [1h] Sobre EMA20
+2026-05-22 14:56:13.581698,PENGU/USDT,0.0091,37.35,7,0,-3,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 14:56:14.325208,INJ/USDT,5.382,56.06,53,0,0,🔴 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20 | [1h] Sobre EMA50
+2026-05-22 14:56:15.069125,AVAX/USDT,9.247,33.78,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:56:15.810855,SPK/USDT,0.0279,29.76,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil | [4h] MACD Bullish
+2026-05-22 14:56:16.560274,ASTER/USDT,0.676,39.16,10,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 14:56:17.654461,RENDER/USDT,1.896,37.03,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:56:18.398483,ICP/USDT,2.538,40.79,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:56:19.151959,DASH/USDT,43.79,28.23,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 14:56:19.908728,PEPE/USDT,0.0,34.29,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:56:20.673390,LTC/USDT,53.25,33.42,-15,0,-8,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:56:21.441520,DOT/USDT,1.285,41.57,18,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:56:22.208101,AAVE/USDT,86.33,37.7,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:56:22.970151,FDUSD/USDT,0.9984,29.62,-7,0,-4,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 14:56:24.069814,ENA/USDT,0.1025,35.01,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:56:24.827303,PROVE/USDT,0.2845,39.76,10,0,-3,🔴 ❌ DÉBIL,[1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:56:25.579951,HBAR/USDT,0.0888,43.43,20,0,-3,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Consolidando 👀
+2026-05-22 14:56:26.343943,UNI/USDT,3.495,35.36,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 14:56:27.098252,VIRTUAL/USDT,0.7424,41.89,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:56:27.888673,PAXG/USDT,4503.2,43.6,12,0,4,🔴 ❌ DÉBIL,[1h] Explosión de Volumen | [4h] MACD Bullish
+2026-05-22 14:56:28.641333,UTK/USDT,0.008,45.84,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:56:29.396955,FIL/USDT,0.984,38.56,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:56:30.155053,LUNC/USDT,0.0001,48.71,17,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] MACD Bullish
+2026-05-22 14:56:30.911570,XAUT/USDT,4499.56,42.53,17,0,9,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Explosión de Volumen | [1h] Explosión de Volumen | [4h] MACD Bullish
+2026-05-22 14:56:31.657914,OPG/USDT,0.2287,,0,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish
+2026-05-22 14:56:32.414015,APT/USDT,0.955,39.73,7,0,-3,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Volumen Alto | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:56:33.180238,ZBT/USDT,0.1568,56.39,48,0,-4,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20 | [1h] Sobre EMA50
+2026-05-22 14:56:33.925547,LPT/USDT,2.146,44.94,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:56:34.698400,TIA/USDT,0.4272,44.38,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:56:35.451664,币安人生/USDT,0.4288,38.89,12,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [15m] Consolidando 👀 | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:56:36.209071,BIO/USDT,0.0347,42.8,8,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Explosión de Volumen | [4h] MACD Bullish
+2026-05-22 14:56:36.964730,XPL/USDT,0.0845,31.51,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:56:37.710269,TRUMP/USDT,2.043,41.3,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:56:49.945773,USDC/USDT,1.0008,62.19,73,1,5,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Consolidando 👀
+2026-05-22 14:56:50.694143,BTC/USDT,75970.96,28.0,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:56:51.435700,ETH/USDT,2072.55,28.23,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:56:52.207046,SOL/USDT,84.93,34.52,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:56:52.980236,NEAR/USDT,2.101,49.4,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:56:53.726228,USD1/USDT,1.0005,45.9,35,0,8,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [1h] MACD Bullish | [1h] Consolidando 👀 | [4h] Sobre EMA50
+2026-05-22 14:56:54.471133,ZEC/USDT,598.21,20.83,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Explosión de Volumen | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:56:55.236802,XRP/USDT,1.3408,31.69,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:56:55.998895,SUI/USDT,1.0625,35.61,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 14:56:57.094808,BNB/USDT,652.83,42.95,13,0,-9,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 14:56:57.867646,ONDO/USDT,0.3943,37.11,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:56:58.633263,EDEN/USDT,0.1121,40.76,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:56:59.375071,EUR/USDT,1.1611,44.67,20,0,-3,🔴 ❌ DÉBIL,[15m] Explosión de Volumen | [1h] MACD Bullish | [4h] MACD Bullish
+2026-05-22 14:57:00.129427,DOGE/USDT,0.1039,37.94,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:57:01.567224,WLD/USDT,0.2803,50.19,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:57:02.326505,SAHARA/USDT,0.0338,42.99,-2,0,0,🔴 ❌ DÉBIL,[15m] Consolidando 👀
+2026-05-22 14:57:03.581686,TRX/USDT,0.3625,45.97,37,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀 | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 14:57:04.663819,ALLO/USDT,0.1001,63.02,70,4,0,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 14:57:05.420038,RLUSD/USDT,1.0011,50.99,47,0,0,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] Explosión de Volumen | [1h] Tendencia Alcista
+2026-05-22 14:57:06.841406,TAO/USDT,273.6,39.75,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Volumen Alto | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:57:07.930183,ALT/USDT,0.0086,49.39,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:57:08.665542,GENIUS/USDT,0.6212,,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 14:57:09.429083,ADA/USDT,0.2454,35.16,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:57:10.691711,TON/USDT,1.897,27.1,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:57:11.782174,LINK/USDT,9.533,36.83,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:57:12.863754,FIDA/USDT,0.0348,38.07,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:57:13.777141,FET/USDT,0.203,46.05,17,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:57:14.857046,U/USDT,1.0007,42.7,20,0,-38,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 14:57:15.631077,PENGU/USDT,0.0091,37.32,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 14:57:16.393942,INJ/USDT,5.386,56.22,53,0,0,🔴 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20 | [1h] Sobre EMA50
+2026-05-22 14:57:17.474008,AVAX/USDT,9.247,33.78,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:57:18.585275,SPK/USDT,0.028,30.14,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil | [4h] MACD Bullish
+2026-05-22 14:57:20.000465,ASTER/USDT,0.677,40.07,17,0,7,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:57:20.756950,RENDER/USDT,1.895,36.81,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:57:21.513047,ICP/USDT,2.535,40.47,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:57:22.598925,DASH/USDT,43.79,28.23,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 14:57:23.336684,PEPE/USDT,0.0,34.29,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:57:24.589928,LTC/USDT,53.25,33.42,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:57:25.343518,DOT/USDT,1.286,42.09,18,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:57:26.098637,AAVE/USDT,86.35,37.89,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:57:26.864658,FDUSD/USDT,0.9983,27.17,-10,0,-3,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 14:57:27.624421,ENA/USDT,0.1025,35.01,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 14:57:28.378315,PROVE/USDT,0.2847,39.95,10,0,0,🔴 ❌ DÉBIL,[1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:57:29.150451,HBAR/USDT,0.0888,43.54,20,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Consolidando 👀
+2026-05-22 14:57:29.896857,UNI/USDT,3.494,35.17,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 14:57:30.661013,VIRTUAL/USDT,0.7425,41.94,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:57:31.405627,PAXG/USDT,4503.34,43.66,12,0,0,🔴 ❌ DÉBIL,[1h] Explosión de Volumen | [4h] MACD Bullish
+2026-05-22 14:57:32.147628,UTK/USDT,0.008,45.84,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 14:57:32.904723,FIL/USDT,0.984,38.56,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:57:33.651426,LUNC/USDT,0.0001,48.71,17,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] MACD Bullish
+2026-05-22 14:57:34.416001,XAUT/USDT,4498.58,42.15,17,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Explosión de Volumen | [1h] Explosión de Volumen | [4h] MACD Bullish
+2026-05-22 14:57:35.156810,OPG/USDT,0.2289,,0,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish
+2026-05-22 14:57:35.903838,APT/USDT,0.955,39.73,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Volumen Alto | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 14:57:36.644373,ZBT/USDT,0.1569,56.54,52,0,4,🔴 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20 | [1h] Sobre EMA50
+2026-05-22 14:57:37.414894,TIA/USDT,0.4273,44.46,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 14:57:38.161060,LPT/USDT,2.144,44.57,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 14:57:38.910068,币安人生/USDT,0.4288,38.89,12,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [15m] Consolidando 👀 | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 14:57:39.658690,BIO/USDT,0.0347,42.8,8,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Explosión de Volumen | [4h] MACD Bullish
+2026-05-22 14:57:40.417541,XPL/USDT,0.0845,31.51,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 14:57:41.185265,TRUMP/USDT,2.041,40.77,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:00:31.926970,USDC/USDT,1.0008,62.19,68,0,0,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 15:00:32.689013,BTC/USDT,75966.06,28.15,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:00:33.435054,ETH/USDT,2073.06,28.68,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:00:34.221254,SOL/USDT,84.99,35.28,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:00:34.995368,NEAR/USDT,2.113,50.84,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:00:35.741194,USD1/USDT,1.0005,43.46,32,0,0,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish | [15m] Consolidando 👀 | [1h] MACD Bullish | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:00:36.486990,ZEC/USDT,597.56,20.92,-3,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:00:37.279851,XRP/USDT,1.3424,33.65,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:00:38.036731,SUI/USDT,1.0647,36.66,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:00:38.795250,BNB/USDT,653.31,43.91,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 15:00:39.572897,ONDO/USDT,0.3959,38.06,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:00:40.344034,EDEN/USDT,0.1143,41.91,15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:00:41.417247,EUR/USDT,1.161,43.92,0,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [4h] MACD Bullish
+2026-05-22 15:00:42.171690,DOGE/USDT,0.104,39.01,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:00:43.609281,WLD/USDT,0.281,50.81,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:00:44.699232,SAHARA/USDT,0.0338,43.44,-2,0,0,🔴 ❌ DÉBIL,[15m] Consolidando 👀
+2026-05-22 15:00:45.440393,TRX/USDT,0.3625,45.97,37,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀 | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 15:00:46.516406,ALLO/USDT,0.0999,62.71,70,1,0,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 15:00:47.617629,RLUSD/USDT,1.0011,50.99,42,0,0,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀
+2026-05-22 15:00:48.727757,TAO/USDT,274.1,40.59,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:00:49.798638,ALT/USDT,0.0086,49.52,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 15:00:50.876329,GENIUS/USDT,0.6187,,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 15:00:51.751198,ADA/USDT,0.2456,36.16,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:00:52.522542,TON/USDT,1.898,27.22,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:00:53.961903,LINK/USDT,9.542,37.5,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 15:00:55.045613,FIDA/USDT,0.0345,37.61,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:00:56.132574,FET/USDT,0.2032,46.41,20,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:00:56.890076,U/USDT,1.0007,42.7,20,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 15:00:57.656761,PENGU/USDT,0.0091,37.97,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:00:58.746221,INJ/USDT,5.418,57.54,67,0,0,🟡 👀 VIGILAR,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] RSI Bullish
+2026-05-22 15:01:09.689046,USDC/USDT,1.0008,62.19,73,1,5,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Consolidando 👀
+2026-05-22 15:01:10.452654,BTC/USDT,75987.89,28.46,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:01:11.194648,ETH/USDT,2073.76,29.01,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:01:11.973783,SOL/USDT,85.01,35.47,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:01:12.726823,NEAR/USDT,2.116,51.22,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:01:13.471978,USD1/USDT,1.0005,43.46,32,0,0,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish | [15m] Consolidando 👀 | [1h] MACD Bullish | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:01:14.223544,ZEC/USDT,598.54,22.02,-3,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:01:14.985354,XRP/USDT,1.342,33.14,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:01:15.791123,SUI/USDT,1.0632,36.17,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:01:16.556415,BNB/USDT,653.23,43.75,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 15:01:17.334524,ONDO/USDT,0.3959,38.06,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:01:18.116098,EDEN/USDT,0.114,41.75,15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:01:18.882676,EUR/USDT,1.161,43.92,0,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [4h] MACD Bullish
+2026-05-22 15:01:20.140328,DOGE/USDT,0.1039,38.59,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:01:21.247418,WLD/USDT,0.2811,50.91,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:01:22.320172,SAHARA/USDT,0.0337,43.06,-2,0,0,🔴 ❌ DÉBIL,[15m] Consolidando 👀
+2026-05-22 15:01:23.406252,TRX/USDT,0.3624,45.4,37,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀 | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 15:01:24.649449,ALLO/USDT,0.0998,62.42,70,2,0,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 15:01:25.419055,RLUSD/USDT,1.0011,50.99,42,0,0,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀
+2026-05-22 15:01:26.179512,TAO/USDT,274.3,40.93,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:01:27.251268,ALT/USDT,0.0086,49.52,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 15:01:27.990252,GENIUS/USDT,0.6191,,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 15:01:28.756789,ADA/USDT,0.2457,36.42,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:01:29.842911,TON/USDT,1.899,27.36,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:01:30.586047,LINK/USDT,9.544,37.65,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 15:01:31.360855,FIDA/USDT,0.0344,37.39,2,0,-5,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:01:32.104413,FET/USDT,0.2032,46.41,20,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:01:33.198137,U/USDT,1.0007,42.7,20,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 15:01:33.977422,PENGU/USDT,0.0091,38.29,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:01:34.761611,INJ/USDT,5.418,57.54,67,0,0,🟡 👀 VIGILAR,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] RSI Bullish
+2026-05-22 15:02:26.065444,USDC/USDT,1.0008,62.19,68,1,-5,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 15:02:26.816950,BTC/USDT,76013.56,29.18,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:02:27.561222,ETH/USDT,2073.7,28.97,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:02:28.348232,SOL/USDT,85.01,35.47,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:02:29.114845,NEAR/USDT,2.118,51.47,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:02:29.862560,USD1/USDT,1.0005,43.46,32,0,0,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish | [15m] Consolidando 👀 | [1h] MACD Bullish | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:02:30.638873,ZEC/USDT,599.74,23.34,-3,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:02:31.399809,XRP/USDT,1.3426,33.9,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:02:32.171161,SUI/USDT,1.0638,36.34,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:02:32.950519,BNB/USDT,653.2,43.69,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 15:02:33.730123,ONDO/USDT,0.3959,38.06,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:02:34.827866,EDEN/USDT,0.1138,41.67,15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:02:35.586301,EUR/USDT,1.161,43.92,0,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [4h] MACD Bullish
+2026-05-22 15:02:36.674182,DOGE/USDT,0.104,38.91,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:02:37.770401,WLD/USDT,0.2807,50.52,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:02:38.533246,SAHARA/USDT,0.0336,41.93,-5,0,-3,🔴 ❌ DÉBIL,
+2026-05-22 15:02:39.624406,TRX/USDT,0.3624,45.4,37,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀 | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 15:02:41.034969,ALLO/USDT,0.0989,59.94,65,2,-5,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish | [1h] Sobre EMA20
+2026-05-22 15:02:41.815617,RLUSD/USDT,1.0011,50.99,42,0,0,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀
+2026-05-22 15:02:42.916486,TAO/USDT,274.4,41.1,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:02:43.662958,ALT/USDT,0.0087,49.66,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 15:02:44.731746,GENIUS/USDT,0.6334,,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 15:02:45.941409,ADA/USDT,0.2457,36.42,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:02:46.765233,TON/USDT,1.898,27.22,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:02:48.349021,LINK/USDT,9.542,37.5,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 15:02:49.128914,FIDA/USDT,0.0346,37.79,7,0,5,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:02:50.215303,FET/USDT,0.2031,46.24,20,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:02:50.971749,U/USDT,1.0008,50.69,20,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 15:02:52.245206,PENGU/USDT,0.0091,37.86,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:02:53.009693,INJ/USDT,5.427,57.91,67,0,0,🟡 👀 VIGILAR,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] RSI Bullish
+2026-05-22 15:08:07.145439,USDC/USDT,1.0008,59.95,68,0,0,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 15:08:07.887871,BTC/USDT,76006.72,28.99,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:08:08.632708,ETH/USDT,2072.54,28.54,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:08:09.391858,SOL/USDT,84.95,35.01,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:08:10.139375,NEAR/USDT,2.114,50.96,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:08:10.883800,USD1/USDT,1.0005,43.46,32,0,0,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish | [15m] Consolidando 👀 | [1h] MACD Bullish | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:08:11.651903,ZEC/USDT,600.59,24.24,-3,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:08:12.411347,XRP/USDT,1.3415,32.83,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:08:13.166986,SUI/USDT,1.0637,36.31,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:08:13.935412,BNB/USDT,652.93,43.26,13,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 15:08:14.714020,ONDO/USDT,0.3931,36.84,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:08:15.507543,EDEN/USDT,0.1156,42.61,15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:08:16.282584,EUR/USDT,1.161,43.92,0,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [4h] MACD Bullish
+2026-05-22 15:08:17.385726,DOGE/USDT,0.104,38.65,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:08:18.810756,WLD/USDT,0.279,48.94,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:08:19.896803,SAHARA/USDT,0.0335,41.69,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 15:08:21.312376,TRX/USDT,0.3624,45.4,37,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀 | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 15:08:22.065250,ALLO/USDT,0.0982,58.15,60,0,0,🟡 👀 VIGILAR,[15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish | [1h] Sobre EMA20 | [1h] Sobre EMA50
+2026-05-22 15:08:23.146446,RLUSD/USDT,1.0012,55.84,68,0,0,🟡 👀 VIGILAR,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 15:08:24.258970,TAO/USDT,274.2,40.76,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:08:25.005840,GENIUS/USDT,0.6324,,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 15:08:26.088863,ALT/USDT,0.0086,49.11,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 15:08:26.848063,ADA/USDT,0.2459,37.29,0,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 15:08:28.259124,TON/USDT,1.894,26.65,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:08:29.007452,LINK/USDT,9.534,37.06,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 15:08:30.423471,FIDA/USDT,0.0346,37.92,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:08:31.178843,FET/USDT,0.2029,45.91,17,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:08:32.085701,U/USDT,1.0007,42.7,20,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 15:08:32.872325,PENGU/USDT,0.0091,37.39,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 15:08:34.322069,INJ/USDT,5.396,56.53,62,0,0,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20
+2026-05-22 15:08:46.442169,USDC/USDT,1.0008,59.95,73,1,5,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Consolidando 👀
+2026-05-22 15:08:47.193767,BTC/USDT,75996.35,28.7,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:08:47.942316,ETH/USDT,2071.72,28.32,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:08:48.712568,SOL/USDT,84.94,34.94,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:08:49.465455,NEAR/USDT,2.11,50.45,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:08:50.369202,USD1/USDT,1.0005,43.46,32,0,0,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish | [15m] Consolidando 👀 | [1h] MACD Bullish | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:08:51.132472,ZEC/USDT,600.75,24.4,-3,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:08:51.885076,XRP/USDT,1.3414,32.77,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:08:52.658074,SUI/USDT,1.0628,36.05,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:08:53.417741,BNB/USDT,652.8,43.05,13,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 15:08:54.200478,ONDO/USDT,0.3928,36.73,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:08:54.984036,EDEN/USDT,0.1157,42.67,15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:08:55.792557,EUR/USDT,1.1611,44.67,3,0,3,🔴 ❌ DÉBIL,[4h] MACD Bullish
+2026-05-22 15:08:56.564783,DOGE/USDT,0.104,38.65,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:08:57.660236,WLD/USDT,0.2789,48.85,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:08:58.738823,SAHARA/USDT,0.0335,41.81,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 15:08:59.846743,TRX/USDT,0.3624,45.4,30,0,-7,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:09:00.596533,ALLO/USDT,0.0983,58.4,60,0,0,🟡 👀 VIGILAR,[15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish | [1h] Sobre EMA20 | [1h] Sobre EMA50
+2026-05-22 15:09:01.850740,RLUSD/USDT,1.0012,55.84,68,0,0,🟡 👀 VIGILAR,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 15:09:02.958316,TAO/USDT,274.1,40.59,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:09:04.202502,GENIUS/USDT,0.6321,,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 15:09:04.958062,ALT/USDT,0.0086,48.98,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 15:09:05.766644,ADA/USDT,0.246,37.72,0,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 15:09:06.969679,TON/USDT,1.894,26.65,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:09:07.731722,LINK/USDT,9.534,37.06,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 15:09:08.828071,FIDA/USDT,0.0346,37.72,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:09:09.586549,FET/USDT,0.2029,45.91,17,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:09:10.351246,U/USDT,1.0007,42.7,20,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 15:09:11.120615,PENGU/USDT,0.0091,37.2,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 15:09:11.895492,INJ/USDT,5.38,55.65,62,0,0,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20
+2026-05-22 15:09:35.748946,USDC/USDT,1.0008,62.19,73,2,0,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Consolidando 👀
+2026-05-22 15:09:36.500498,BTC/USDT,76006.72,28.99,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:09:37.250638,ETH/USDT,2072.05,28.41,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:09:38.022975,SOL/USDT,84.95,35.01,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:09:38.789464,NEAR/USDT,2.111,50.58,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:09:39.866353,USD1/USDT,1.0005,43.46,32,0,0,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish | [15m] Consolidando 👀 | [1h] MACD Bullish | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:09:40.973307,ZEC/USDT,599.88,23.49,-3,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:09:41.733197,XRP/USDT,1.3416,32.89,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:09:42.500216,SUI/USDT,1.062,35.83,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:09:43.762760,BNB/USDT,652.76,42.99,13,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 15:09:44.536033,ONDO/USDT,0.3921,36.49,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:09:45.827327,EDEN/USDT,0.1163,42.98,15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:09:46.923057,EUR/USDT,1.161,43.92,0,0,-3,🔴 ❌ DÉBIL,[15m] RSI Débil | [4h] MACD Bullish
+2026-05-22 15:09:48.190137,DOGE/USDT,0.104,38.71,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:09:48.966153,WLD/USDT,0.2783,48.31,30,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:09:50.066939,SAHARA/USDT,0.0336,42.3,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 15:09:50.819349,TRX/USDT,0.3624,45.4,37,0,7,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀 | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 15:09:52.067733,ALLO/USDT,0.0982,58.15,60,0,0,🟡 👀 VIGILAR,[15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish | [1h] Sobre EMA20 | [1h] Sobre EMA50
+2026-05-22 15:09:52.831054,RLUSD/USDT,1.0012,55.84,68,0,0,🟡 👀 VIGILAR,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 15:09:53.913501,TAO/USDT,274.1,40.59,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:09:55.141285,GENIUS/USDT,0.6305,,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 15:09:55.894851,ALT/USDT,0.0086,48.85,27,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 15:09:56.969916,ADA/USDT,0.2458,36.86,-7,0,-7,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:09:57.738965,TON/USDT,1.897,27.07,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:09:58.485901,LINK/USDT,9.538,37.25,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 15:09:59.732355,FIDA/USDT,0.0346,37.89,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:10:00.482091,FET/USDT,0.2028,45.74,17,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:10:01.243099,U/USDT,1.0007,42.7,20,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 15:10:02.014593,PENGU/USDT,0.0091,37.43,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 15:10:02.786762,INJ/USDT,5.393,56.36,62,0,0,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20
+2026-05-22 15:16:29.988890,USDC/USDT,1.0008,59.95,80,1,0,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Momentum Confirmado 🔥
+2026-05-22 15:16:30.747529,BTC/USDT,75996.03,28.69,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:16:31.500007,ETH/USDT,2072.55,28.54,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:16:32.262745,SOL/USDT,85.05,35.96,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:16:33.019003,NEAR/USDT,2.109,50.32,33,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:16:33.766164,USD1/USDT,1.0005,43.46,32,0,0,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish | [15m] Consolidando 👀 | [1h] MACD Bullish | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:16:34.527119,ZEC/USDT,603.91,27.56,-3,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:16:35.302562,XRP/USDT,1.341,32.52,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:16:36.088292,SUI/USDT,1.0618,35.77,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:16:37.185734,BNB/USDT,653.29,43.87,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 15:16:38.308481,ONDO/USDT,0.3907,36.0,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:16:39.105202,EDEN/USDT,0.1166,43.14,15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:16:40.178695,EUR/USDT,1.1611,44.67,0,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [4h] MACD Bullish
+2026-05-22 15:16:41.289927,DOGE/USDT,0.104,39.22,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:16:42.053655,WLD/USDT,0.2791,49.03,33,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:16:43.141038,SAHARA/USDT,0.0335,41.81,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 15:16:44.229037,TRX/USDT,0.3626,46.64,40,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [15m] Consolidando 👀 | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀 | [4h] RSI Bullish
+2026-05-22 15:16:45.472779,ALLO/USDT,0.0963,53.77,52,0,0,🔴 👀 VIGILAR,[15m] Tendencia Alcista | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] MACD Bullish | [1h] Tendencia Alcista | [4h] RSI Bullish
+2026-05-22 15:16:46.574323,RLUSD/USDT,1.0011,50.99,42,0,0,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀
+2026-05-22 15:16:47.671113,TAO/USDT,273.6,39.89,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:16:48.412809,GENIUS/USDT,0.6231,,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 15:16:49.664405,ALT/USDT,0.0085,47.81,30,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 15:16:50.745691,ADA/USDT,0.2459,37.29,0,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 15:16:51.511676,TON/USDT,1.894,26.65,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:16:52.753626,LINK/USDT,9.536,37.15,-7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 15:16:53.534463,FIDA/USDT,0.0355,40.73,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:16:54.789428,FET/USDT,0.2018,44.37,13,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:16:56.023486,U/USDT,1.0007,42.7,20,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista | [4h] Consolidando 👀
+2026-05-22 15:16:57.283646,PENGU/USDT,0.0091,36.94,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 15:16:58.056096,INJ/USDT,5.363,54.75,60,0,0,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] Sobre EMA20 | [1h] Sobre EMA50
+2026-05-22 15:20:26.865720,USDC/USDT,1.0008,62.19,77,1,0,🟡 🚀 MUY FUERTE,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 15:20:27.621004,BTC/USDT,76038.34,29.87,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:20:28.396400,ETH/USDT,2074.31,29.38,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:20:29.201004,SOL/USDT,85.09,36.44,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:20:29.953303,NEAR/USDT,2.118,51.47,38,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:20:30.712665,USD1/USDT,1.0005,43.46,32,0,0,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish | [15m] Consolidando 👀 | [1h] MACD Bullish | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:20:31.480082,ZEC/USDT,603.19,26.87,-3,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:20:32.403396,XRP/USDT,1.3414,32.77,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:20:33.166426,SUI/USDT,1.0639,36.37,-12,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 15:20:34.274377,BNB/USDT,653.34,43.98,22,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 15:20:35.053692,ONDO/USDT,0.388,35.11,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:20:35.853869,EDEN/USDT,0.1166,43.14,15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:20:36.716036,EUR/USDT,1.161,43.92,0,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [4h] MACD Bullish
+2026-05-22 15:20:37.513715,DOGE/USDT,0.1042,40.51,17,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:20:38.280216,WLD/USDT,0.2796,49.49,38,0,0,🔴 ❌ DÉBIL,[1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:20:39.512185,SAHARA/USDT,0.0336,42.06,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 15:20:40.601462,TRX/USDT,0.3626,46.64,40,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [15m] Consolidando 👀 | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [1h] Consolidando 👀 | [4h] RSI Bullish
+2026-05-22 15:20:41.351627,ALLO/USDT,0.0966,54.42,57,0,0,🔴 👀 VIGILAR,[15m] Tendencia Alcista | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] MACD Bullish | [1h] Tendencia Alcista | [4h] RSI Bullish
+2026-05-22 15:20:42.762561,RLUSD/USDT,1.0012,55.84,72,1,0,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [15m] Consolidando 👀 | [1h] RSI Bullish
+2026-05-22 15:20:44.195704,TAO/USDT,273.7,40.01,5,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:20:46.259954,GENIUS/USDT,0.6221,,-5,0,0,🔴 ❌ DÉBIL,
+2026-05-22 15:20:47.553977,ALT/USDT,0.0086,48.33,30,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 15:20:48.373966,ADA/USDT,0.2461,38.14,0,0,0,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 15:20:49.453288,TON/USDT,1.898,27.22,-15,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:20:50.536242,LINK/USDT,9.553,38.34,2,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 15:20:51.285972,FIDA/USDT,0.0356,40.98,10,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:20:52.032431,FET/USDT,0.2022,44.91,17,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 15:20:52.794606,U/USDT,1.0008,50.69,62,0,0,🟡 👀 VIGILAR,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Momentum Confirmado 🔥 | [15m] Consolidando 👀
+2026-05-22 15:20:53.570212,PENGU/USDT,0.0091,37.33,7,0,0,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 15:20:54.337125,INJ/USDT,5.424,57.79,78,1,0,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Momentum Confirmado 🔥
+2026-05-22 15:49:08.618216,USDC/USDT,1.0008,62.19,70,1,0,🔥,🟡 🚀 MUY FUERTE,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20
+2026-05-22 15:49:09.385984,BTC/USDT,76035.71,29.8,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:49:10.138131,ETH/USDT,2078.73,32.21,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:49:10.893792,SOL/USDT,85.22,37.97,-3,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 15:49:11.643185,NEAR/USDT,2.099,49.06,43,0,0,🔥,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 15:49:12.386698,USD1/USDT,1.0006,48.71,42,0,0,,🔴 ❌ DÉBIL,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Momentum Confirmado 🔥 | [1h] Sobre EMA20
+2026-05-22 15:49:13.136880,ZEC/USDT,602.75,26.44,5,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:49:13.921087,XRP/USDT,1.3431,34.52,-3,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:49:15.028536,SUI/USDT,1.0655,37.06,-3,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 15:49:15.795652,BNB/USDT,653.92,45.16,30,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 15:49:16.903803,ONDO/USDT,0.3893,35.53,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:49:17.671704,EDEN/USDT,0.117,43.35,23,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 15:49:18.432285,EUR/USDT,1.1612,45.6,3,0,0,,🔴 ❌ DÉBIL,[4h] MACD Bullish
+2026-05-22 15:49:19.194985,DOGE/USDT,0.1043,42.03,17,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:49:20.451200,WLD/USDT,0.2821,51.83,47,0,0,🔥,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 15:49:21.199749,SAHARA/USDT,0.0334,41.16,-5,0,0,,🔴 ❌ DÉBIL,
+2026-05-22 15:49:22.446117,TRX/USDT,0.3628,47.94,35,0,0,,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 15:49:23.695298,ALLO/USDT,0.0969,55.08,68,0,0,🔥,🟡 👀 VIGILAR,[15m] Sobre EMA50 | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] MACD Bullish
+2026-05-22 15:49:24.451954,RLUSD/USDT,1.0011,50.99,32,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 15:49:25.690380,TAO/USDT,273.6,39.89,10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 15:49:26.429418,GENIUS/USDT,0.6283,,-5,0,0,,🔴 ❌ DÉBIL,
+2026-05-22 15:49:27.665043,ALT/USDT,0.0085,47.81,30,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 15:49:28.423187,ADA/USDT,0.2467,40.56,3,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish
+2026-05-22 15:49:29.683861,TON/USDT,1.896,26.93,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 15:49:30.992324,LINK/USDT,9.555,38.49,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 15:49:31.746675,FIDA/USDT,0.035,39.23,7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:49:32.992306,FET/USDT,0.2023,45.04,25,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 15:49:34.110047,U/USDT,1.0007,42.7,17,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 15:49:35.354866,PENGU/USDT,0.0091,37.1,7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 15:49:36.128629,INJ/USDT,5.445,58.63,78,1,0,🔥,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Momentum Confirmado 🔥
+2026-05-22 16:33:44.345937,USDC/USDT,1.0008,63.55,70,1,0,🔥,🟡 🚀 MUY FUERTE,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20
+2026-05-22 16:33:45.098779,BTC/USDT,75790.0,26.17,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 16:33:45.848231,ETH/USDT,2072.09,30.08,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 16:33:46.620742,SOL/USDT,84.97,35.95,-3,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 16:33:47.366985,USD1/USDT,1.0006,47.9,47,0,0,,🔴 ❌ DÉBIL,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Momentum Confirmado 🔥
+2026-05-22 16:33:48.137316,NEAR/USDT,2.102,49.69,47,0,0,🔥,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 16:33:48.881362,ZEC/USDT,595.5,22.4,5,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 16:33:49.636209,XRP/USDT,1.341,32.83,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 16:33:50.414920,SUI/USDT,1.0575,34.5,-3,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 16:33:51.185831,BNB/USDT,652.16,41.94,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 16:33:51.958043,ONDO/USDT,0.3829,33.39,-2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 16:33:53.059480,EDEN/USDT,0.1143,42.12,23,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 16:33:53.803529,EUR/USDT,1.161,43.86,0,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [4h] MACD Bullish
+2026-05-22 16:33:54.588449,DOGE/USDT,0.1035,37.01,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil | [4h] MACD Bullish
+2026-05-22 16:33:55.853986,WLD/USDT,0.2824,52.17,47,0,0,🔥,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 16:33:56.940587,SAHARA/USDT,0.0333,40.31,-5,0,0,,🔴 ❌ DÉBIL,
+2026-05-22 16:33:57.718519,TRX/USDT,0.3631,49.86,43,0,0,,🔴 ❌ DÉBIL,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] MACD Bullish | [15m] Momentum Confirmado 🔥 | [1h] Sobre EMA50 | [1h] Tendencia Alcista
+2026-05-22 16:33:58.486132,RLUSD/USDT,1.0012,55.84,65,0,0,,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20
+2026-05-22 16:33:59.734313,ALLO/USDT,0.0938,48.68,35,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Alcista | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 16:34:00.832222,TAO/USDT,270.4,36.32,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 16:34:01.910621,GENIUS/USDT,0.6238,,-5,0,0,,🔴 ❌ DÉBIL,
+2026-05-22 16:34:03.149540,ALT/USDT,0.0083,45.23,22,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 16:34:04.000251,ADA/USDT,0.2452,35.62,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 16:34:05.323503,TON/USDT,1.868,23.35,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 16:34:06.077820,LINK/USDT,9.508,36.04,-3,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 16:34:06.841778,FIDA/USDT,0.034,36.75,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 16:34:08.102838,FET/USDT,0.2001,42.05,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] MACD Bullish
+2026-05-22 16:34:08.885543,U/USDT,1.0007,42.7,17,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 16:34:10.154909,PENGU/USDT,0.0089,32.19,-2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 16:34:10.972679,INJ/USDT,5.375,54.63,60,0,0,🔥,🟡 👀 VIGILAR,[15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] Tendencia Alcista
+2026-05-22 16:52:37.798804,USDC/USDT,1.0008,61.18,62,0,0,🔥,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20 | [1h] Sobre EMA50
+2026-05-22 16:52:38.549762,BTC/USDT,75752.37,25.78,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 16:52:39.339742,ETH/USDT,2073.15,30.37,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 16:52:40.112328,SOL/USDT,84.96,35.88,-3,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 16:52:40.868084,NEAR/USDT,2.084,47.39,43,0,0,🔥,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 16:52:41.611370,USD1/USDT,1.0005,47.11,33,0,0,,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] MACD Bullish | [4h] Sobre EMA50
+2026-05-22 16:52:42.368526,ZEC/USDT,594.34,22.04,5,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 16:52:43.129880,XRP/USDT,1.3398,32.08,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 16:52:43.902463,SUI/USDT,1.0572,34.42,-3,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 16:52:44.675243,BNB/USDT,651.95,41.6,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 16:52:45.439858,ONDO/USDT,0.3841,33.77,7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 16:52:46.207207,EDEN/USDT,0.1135,41.8,23,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 16:52:46.990470,EUR/USDT,1.1611,44.67,3,0,0,,🔴 ❌ DÉBIL,[4h] MACD Bullish
+2026-05-22 16:52:47.768862,DOGE/USDT,0.1035,36.74,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil | [4h] MACD Bullish
+2026-05-22 16:52:49.050969,WLD/USDT,0.2803,50.06,47,0,0,🔥,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 16:52:50.305217,SAHARA/USDT,0.0332,39.72,-8,0,0,,🔴 ❌ DÉBIL,[1h] RSI Débil
+2026-05-22 16:52:51.075786,TRX/USDT,0.3628,47.95,30,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 16:52:52.366330,RLUSD/USDT,1.0012,55.84,65,0,0,,🟡 👀 VIGILAR,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20
+2026-05-22 16:52:53.113316,ALLO/USDT,0.0934,47.94,35,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Alcista | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 16:52:54.205290,TAO/USDT,270.5,36.42,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 16:52:55.442952,GENIUS/USDT,0.6353,,8,0,0,,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish
+2026-05-22 16:52:56.191907,ALT/USDT,0.0083,44.86,22,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 16:52:57.447651,ADA/USDT,0.2453,35.87,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 16:52:58.214323,TON/USDT,1.88,24.79,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 16:52:58.959852,LINK/USDT,9.516,36.41,-3,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 16:52:59.708735,FIDA/USDT,0.0341,36.98,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 16:53:00.460535,FET/USDT,0.2007,42.84,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] MACD Bullish
+2026-05-22 16:53:01.231992,U/USDT,1.0008,51.21,52,0,0,,🔴 👀 VIGILAR,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Momentum Confirmado 🔥 | [1h] Sobre EMA20
+2026-05-22 16:53:02.487319,PENGU/USDT,0.0089,31.48,-2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 16:53:03.263272,INJ/USDT,5.364,54.07,60,0,0,🔥,🟡 👀 VIGILAR,[15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] Tendencia Alcista
+2026-05-22 18:26:39.014106,USDC/USDT,1.0008,61.18,57,0,0,🔥,🔴 👀 VIGILAR,[15m] Sobre EMA50 | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20 | [1h] Sobre EMA50 | [1h] Tendencia Alcista
+2026-05-22 18:26:39.782061,BTC/USDT,75491.57,23.21,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:26:40.530665,ETH/USDT,2067.38,29.4,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:26:41.303301,SOL/USDT,84.31,31.58,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:26:42.060841,NEAR/USDT,2.105,50.28,47,0,0,🔥,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 18:26:42.803906,USD1/USDT,1.0006,55.2,68,0,0,,🟡 👀 VIGILAR,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Momentum Confirmado 🔥
+2026-05-22 18:26:43.559496,ZEC/USDT,587.55,23.75,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 18:26:44.323635,XRP/USDT,1.332,27.5,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:26:45.434256,SUI/USDT,1.0459,31.27,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 18:26:46.196580,BNB/USDT,650.1,38.55,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 18:26:47.303661,ONDO/USDT,0.3851,34.53,7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 18:26:48.072920,DOGE/USDT,0.1015,27.68,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Explosión de Volumen | [1h] RSI Débil | [1h] Explosión de Volumen | [4h] RSI Débil
+2026-05-22 18:26:49.161768,EDEN/USDT,0.1074,39.16,10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 18:26:49.907699,EUR/USDT,1.161,44.53,3,0,0,,🔴 ❌ DÉBIL,[4h] MACD Bullish
+2026-05-22 18:26:51.337291,WLD/USDT,0.2721,42.99,27,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 18:26:52.082465,SAHARA/USDT,0.0344,49.98,33,0,0,,🔴 ❌ DÉBIL,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Explosión de Volumen | [15m] Momentum Confirmado 🔥
+2026-05-22 18:26:52.834986,TRX/USDT,0.3623,44.9,18,0,0,,🔴 ❌ DÉBIL,[1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 18:26:54.270340,RLUSD/USDT,1.0012,55.07,70,1,0,,🟡 🚀 MUY FUERTE,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Volumen Alto | [15m] Tendencia Alcista | [1h] RSI Bullish
+2026-05-22 18:26:55.388181,ALLO/USDT,0.0893,41.08,13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:26:56.619068,TAO/USDT,264.2,30.49,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 18:26:57.395780,TON/USDT,1.85,24.93,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:26:58.456336,GENIUS/USDT,0.6226,,-5,0,0,,🔴 ❌ DÉBIL,
+2026-05-22 18:26:59.545321,ADA/USDT,0.2428,31.27,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:27:00.637290,ALT/USDT,0.0081,41.93,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:27:01.414521,LINK/USDT,9.408,31.65,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:27:02.826934,FET/USDT,0.1972,38.2,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 18:27:03.935569,U/USDT,1.0008,51.77,52,0,0,,🔴 👀 VIGILAR,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Momentum Confirmado 🔥 | [1h] Sobre EMA20
+2026-05-22 18:27:04.711507,FIDA/USDT,0.0342,37.3,10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 18:27:05.813755,PENGU/USDT,0.0087,26.9,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 18:27:06.907208,INJ/USDT,5.147,44.3,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:31:40.298606,USDC/USDT,1.0008,62.79,70,1,0,🔥,🟡 🚀 MUY FUERTE,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] RSI Bullish | [1h] Sobre EMA20
+2026-05-22 18:31:41.056544,BTC/USDT,75444.34,22.77,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:31:41.812006,ETH/USDT,2066.44,28.73,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:31:42.571632,SOL/USDT,84.3,31.51,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:31:43.330784,NEAR/USDT,2.095,48.9,47,0,0,🔥,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 18:31:44.078123,USD1/USDT,1.0006,54.45,60,0,0,,🟡 👀 VIGILAR,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Momentum Confirmado 🔥
+2026-05-22 18:31:44.837242,ZEC/USDT,586.76,22.97,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 18:31:45.602578,XRP/USDT,1.3319,27.45,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:31:46.556669,SUI/USDT,1.0446,30.92,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 18:31:47.662504,BNB/USDT,650.22,38.74,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 18:31:48.427593,ONDO/USDT,0.3843,33.95,7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 18:31:49.184723,DOGE/USDT,0.1015,27.86,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Explosión de Volumen | [4h] RSI Débil
+2026-05-22 18:31:49.951575,EDEN/USDT,0.1094,40.0,10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 18:31:51.043301,EUR/USDT,1.1611,45.55,12,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [4h] MACD Bullish
+2026-05-22 18:31:52.155559,WLD/USDT,0.2721,42.99,27,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 18:31:52.980645,SAHARA/USDT,0.0337,45.29,8,0,0,,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish
+2026-05-22 18:31:54.227228,TRX/USDT,0.3619,42.6,15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 18:31:54.984961,RLUSD/USDT,1.0011,50.09,27,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Alcista | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 18:31:56.076208,ALLO/USDT,0.0892,40.93,10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:31:56.846047,TAO/USDT,263.6,30.0,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 18:31:58.113265,TON/USDT,1.847,23.9,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:31:58.869461,GENIUS/USDT,0.635,,12,0,0,,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish
+2026-05-22 18:32:00.429590,ADA/USDT,0.2427,30.83,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:32:01.184672,ALT/USDT,0.008,41.69,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:32:01.940172,LINK/USDT,9.403,31.45,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:32:03.188954,FET/USDT,0.1971,38.08,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 18:32:03.969989,U/USDT,1.0009,58.79,78,1,0,,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Momentum Confirmado 🔥
+2026-05-22 18:32:05.230689,FIDA/USDT,0.0343,37.82,10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 18:32:06.021260,PENGU/USDT,0.0087,26.88,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 18:32:06.804386,INJ/USDT,5.129,43.6,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:39:22.815005,USDC/USDT,1.0008,62.79,78,1,0,🔥,🟡 🚀 MUY FUERTE,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Explosión de Volumen | [15m] Tendencia Alcista | [1h] RSI Bullish
+2026-05-22 18:39:23.574136,BTC/USDT,75272.09,21.29,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Explosión de Volumen | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:39:24.317793,ETH/USDT,2061.01,26.99,-2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [15m] Volumen Alto | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:39:25.085792,SOL/USDT,84.25,31.21,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:39:25.836780,NEAR/USDT,2.071,45.86,43,0,0,🔥,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 18:39:26.582217,USD1/USDT,1.0005,46.04,53,0,0,,🔴 👀 VIGILAR,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] Acumulación Inteligente 🧠
+2026-05-22 18:39:27.337911,ZEC/USDT,586.4,22.61,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 18:39:28.103215,XRP/USDT,1.3284,25.73,-10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Volumen Alto | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:39:28.876679,SUI/USDT,1.0403,29.84,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 18:39:29.644286,BNB/USDT,649.15,37.1,-2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Acumulación Inteligente 🧠
+2026-05-22 18:39:30.414471,ONDO/USDT,0.3819,32.97,7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 18:39:31.185417,DOGE/USDT,0.1011,26.44,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Explosión de Volumen | [4h] RSI Débil
+2026-05-22 18:39:31.949952,EDEN/USDT,0.1088,39.74,10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 18:39:33.546360,EUR/USDT,1.1609,43.47,3,0,0,,🔴 ❌ DÉBIL,[4h] MACD Bullish
+2026-05-22 18:39:34.642988,WLD/USDT,0.2702,41.04,27,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 18:39:35.408038,RLUSD/USDT,1.0012,55.07,82,1,0,,🟡 🚀 MUY FUERTE,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Explosión de Volumen | [15m] Tendencia Alcista | [1h] RSI Bullish
+2026-05-22 18:39:36.483810,SAHARA/USDT,0.0333,42.48,3,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish
+2026-05-22 18:39:37.237705,TRX/USDT,0.3617,41.54,20,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Acumulación Inteligente 🧠 | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 18:39:38.832829,ALLO/USDT,0.0886,40.03,10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:39:40.259152,TAO/USDT,263.0,29.52,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 18:39:41.024944,TON/USDT,1.836,19.88,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:39:41.778810,GENIUS/USDT,0.627,,-5,0,0,,🔴 ❌ DÉBIL,
+2026-05-22 18:39:42.524622,ADA/USDT,0.2423,29.25,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:39:43.775665,ALT/USDT,0.0079,40.41,13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:39:44.520638,LINK/USDT,9.38,30.55,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:39:45.786451,FET/USDT,0.1962,37.01,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 18:39:46.564362,U/USDT,1.0009,58.79,83,1,0,,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Momentum Confirmado 🔥
+2026-05-22 18:39:47.825860,FIDA/USDT,0.0348,39.89,18,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 18:39:48.601756,PENGU/USDT,0.0087,25.88,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 18:39:49.871965,INJ/USDT,5.1,42.52,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:47:27.478797,USDC/USDT,1.0009,65.64,100,1,0,🔥,🟢 🔥 EXTREMO,[15m] Acumulación Inteligente 🧠 | [15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista
+2026-05-22 18:47:28.237181,BTC/USDT,75329.69,21.76,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:47:28.997513,ETH/USDT,2062.95,27.5,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [1h] Volumen Alto | [4h] RSI Débil
+2026-05-22 18:47:29.755341,SOL/USDT,84.3,31.51,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:47:30.510360,NEAR/USDT,2.097,49.17,52,0,0,🔥,🔴 👀 VIGILAR,[15m] Acumulación Inteligente 🧠 | [15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 18:47:31.257589,USD1/USDT,1.0006,54.45,70,1,0,,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Momentum Confirmado 🔥
+2026-05-22 18:47:32.349755,ZEC/USDT,586.59,22.8,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 18:47:33.133113,XRP/USDT,1.3306,26.78,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:47:33.915503,SUI/USDT,1.0414,30.11,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 18:47:34.674616,BNB/USDT,649.34,37.38,-2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Acumulación Inteligente 🧠
+2026-05-22 18:47:35.772797,ONDO/USDT,0.3824,33.14,7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 18:47:36.548819,DOGE/USDT,0.101,26.15,0,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [1h] Explosión de Volumen | [4h] Volumen Creciendo 📈 | [4h] RSI Débil
+2026-05-22 18:47:37.671464,EDEN/USDT,0.11,40.26,13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 18:47:38.930001,EUR/USDT,1.1611,45.55,22,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] MACD Bullish | [1h] Acumulación Inteligente 🧠 | [4h] MACD Bullish
+2026-05-22 18:47:39.679669,RLUSD/USDT,1.0012,55.07,82,1,0,,🟡 🚀 MUY FUERTE,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Volumen Alto | [15m] Tendencia Alcista | [1h] Volumen Creciendo 📈
+2026-05-22 18:47:40.945490,WLD/USDT,0.271,41.8,27,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 18:47:42.203832,SAHARA/USDT,0.0336,44.44,8,0,0,,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish
+2026-05-22 18:47:43.467679,TRX/USDT,0.3619,42.6,20,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Acumulación Inteligente 🧠 | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 18:47:44.721160,ALLO/USDT,0.0883,39.59,7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:47:45.485337,TAO/USDT,263.5,29.92,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 18:47:46.254310,TON/USDT,1.852,25.59,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:47:47.483527,GENIUS/USDT,0.616,,-5,0,0,,🔴 ❌ DÉBIL,
+2026-05-22 18:47:48.236070,ADA/USDT,0.2427,30.83,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:47:48.982395,ALT/USDT,0.0079,40.29,13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:47:49.733406,LINK/USDT,9.385,30.74,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:47:50.489886,FET/USDT,0.1967,37.6,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 18:47:51.273743,U/USDT,1.0008,51.77,63,0,0,,🟡 👀 VIGILAR,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] Acumulación Inteligente 🧠
+2026-05-22 18:47:52.036595,FIDA/USDT,0.0348,39.74,18,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 18:47:52.834298,PENGU/USDT,0.0087,25.98,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 18:47:53.600165,INJ/USDT,5.164,44.98,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:52:19.392745,BTC/USDT,75391.59,22.29,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:52:20.143610,ETH/USDT,2065.0,28.06,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [1h] Volumen Alto | [4h] RSI Débil
+2026-05-22 18:52:20.930012,SOL/USDT,84.4,32.14,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:52:21.690003,NEAR/USDT,2.083,47.33,50,0,0,🔥,🔴 👀 VIGILAR,[15m] Volumen Creciendo 📈 | [15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 18:52:22.446971,USD1/USDT,1.0007,57.29,70,1,0,,🟡 🚀 MUY FUERTE,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [15m] Momentum Confirmado 🔥
+2026-05-22 18:52:23.196290,ZEC/USDT,587.93,24.11,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 18:52:23.989141,XRP/USDT,1.3332,28.15,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:52:24.757799,SUI/USDT,1.0456,31.19,-8,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Volumen Creciendo 📈 | [1h] RSI Débil
+2026-05-22 18:52:25.508394,BNB/USDT,650.28,38.84,7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Acumulación Inteligente 🧠 | [4h] MACD Bullish
+2026-05-22 18:52:26.298507,ONDO/USDT,0.3818,32.93,7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 18:52:27.074003,DOGE/USDT,0.1013,27.08,0,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [1h] Explosión de Volumen | [4h] Volumen Creciendo 📈 | [4h] RSI Débil
+2026-05-22 18:52:27.845441,EDEN/USDT,0.1094,40.0,10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 18:52:28.948290,EUR/USDT,1.1611,45.55,22,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] MACD Bullish | [1h] Acumulación Inteligente 🧠 | [4h] MACD Bullish
+2026-05-22 18:52:29.698195,RLUSD/USDT,1.0012,55.07,82,1,0,,🟡 🚀 MUY FUERTE,[15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Volumen Alto | [15m] Tendencia Alcista | [1h] Volumen Creciendo 📈
+2026-05-22 18:52:30.787895,WLD/USDT,0.2709,41.69,27,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 18:52:31.873146,SAHARA/USDT,0.0334,43.15,8,0,0,,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish
+2026-05-22 18:52:32.622331,TRX/USDT,0.3621,43.72,23,0,0,,🔴 ❌ DÉBIL,[1h] Tendencia Alcista | [4h] Acumulación Inteligente 🧠 | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 18:52:33.716527,ALLO/USDT,0.0886,40.03,10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:52:34.977556,TAO/USDT,263.9,30.24,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 18:52:35.744648,TON/USDT,1.857,27.21,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:52:36.980656,GENIUS/USDT,0.6178,,-5,0,0,,🔴 ❌ DÉBIL,
+2026-05-22 18:52:38.057751,ADA/USDT,0.243,32.15,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:52:38.805962,ALT/USDT,0.0079,40.52,13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:52:40.053464,LINK/USDT,9.4,31.33,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:52:41.467670,FET/USDT,0.1973,38.33,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 18:52:42.245060,U/USDT,1.0008,51.77,63,0,0,,🟡 👀 VIGILAR,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Tendencia Alcista | [1h] Acumulación Inteligente 🧠
+2026-05-22 18:52:43.028989,FIDA/USDT,0.0351,40.77,32,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 18:52:43.814788,PENGU/USDT,0.0087,26.24,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 18:52:45.104347,INJ/USDT,5.155,44.61,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:52:46.354261,UNI/USDT,3.334,25.27,8,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [1h] Explosión de Volumen | [4h] Volumen Creciendo 📈 | [4h] RSI Débil
+2026-05-22 18:52:47.125399,AVAX/USDT,9.16,29.74,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 18:52:48.389643,RENDER/USDT,1.846,30.5,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 18:52:49.139701,ICP/USDT,2.475,35.41,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:52:50.406213,SPK/USDT,0.0279,30.84,-3,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:57:30.721486,BTC/USDT,75394.54,22.32,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:57:31.477214,ETH/USDT,2065.48,28.2,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [1h] Volumen Alto | [4h] RSI Débil
+2026-05-22 18:57:32.254941,SOL/USDT,84.45,32.82,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:57:33.019240,NEAR/USDT,2.109,50.82,60,0,0,🔥,🟡 👀 VIGILAR,[15m] Volumen Creciendo 📈 | [15m] Sobre EMA20 | [15m] MACD Bullish | [15m] Volumen Alto | [1h] Sobre EMA50 | [1h] Tendencia Alcista
+2026-05-22 18:57:33.958974,ZEC/USDT,586.75,22.96,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 18:57:34.718554,XRP/USDT,1.3351,29.73,-3,0,0,,🔴 ❌ DÉBIL,[15m] Volumen Alto | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:57:35.489797,SUI/USDT,1.045,31.03,-8,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Volumen Creciendo 📈 | [1h] RSI Débil
+2026-05-22 18:57:36.257915,BNB/USDT,651.05,40.61,13,0,0,,🔴 ❌ DÉBIL,[1h] Tendencia Alcista | [4h] Acumulación Inteligente 🧠 | [4h] MACD Bullish
+2026-05-22 18:57:37.035598,ONDO/USDT,0.3812,32.72,7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Tendencia Alcista
+2026-05-22 18:57:37.791133,DOGE/USDT,0.1014,27.4,0,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [1h] Explosión de Volumen | [4h] Volumen Creciendo 📈 | [4h] RSI Débil
+2026-05-22 18:57:38.566841,EDEN/USDT,0.1094,40.0,10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 18:57:39.658590,WLD/USDT,0.27,40.89,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:57:40.407968,SAHARA/USDT,0.0334,43.23,8,0,0,,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish
+2026-05-22 18:57:41.158726,TRX/USDT,0.3622,44.31,23,0,0,,🔴 ❌ DÉBIL,[1h] Tendencia Alcista | [4h] Acumulación Inteligente 🧠 | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 18:57:42.415121,ALLO/USDT,0.0889,40.47,10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:57:43.174751,TAO/USDT,263.9,30.24,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 18:57:44.958603,TON/USDT,1.857,27.21,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:57:45.699593,GENIUS/USDT,0.6156,,-5,0,0,,🔴 ❌ DÉBIL,
+2026-05-22 18:57:46.956123,ADA/USDT,0.2435,34.26,-12,0,0,,🔴 ❌ DÉBIL,[1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:57:47.708018,ALT/USDT,0.008,40.63,13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:57:48.955537,LINK/USDT,9.405,31.53,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:57:49.776521,FET/USDT,0.1974,38.45,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 18:57:51.029802,FIDA/USDT,0.0342,37.62,10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 18:57:52.291812,PENGU/USDT,0.0087,26.65,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 18:57:53.051721,INJ/USDT,5.155,44.61,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 18:57:53.805990,UNI/USDT,3.336,25.38,8,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [1h] Explosión de Volumen | [4h] Volumen Creciendo 📈 | [4h] RSI Débil
+2026-05-22 18:57:54.558127,AVAX/USDT,9.173,31.42,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 18:57:55.817621,RENDER/USDT,1.846,30.5,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 18:57:56.588455,SPK/USDT,0.028,33.69,2,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [15m] Volumen Alto | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 18:57:57.342447,ICP/USDT,2.48,35.83,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:14:14.135592,BTC/USDT,75417.3,24.01,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:14:14.905712,ETH/USDT,2065.33,28.5,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:14:15.678144,SOL/USDT,84.41,32.48,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:14:16.436186,NEAR/USDT,2.079,46.67,47,0,0,🔥,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 19:14:17.187034,XRP/USDT,1.3358,30.81,-12,0,0,,🔴 ❌ DÉBIL,[1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:14:17.950146,ZEC/USDT,586.67,23.02,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 19:14:19.044514,SUI/USDT,1.0428,30.42,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 19:14:19.826810,BNB/USDT,650.2,39.11,18,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Acumulación Inteligente 🧠 | [4h] MACD Bullish
+2026-05-22 19:14:20.618876,ONDO/USDT,0.3778,31.5,10,0,0,,🔴 ❌ DÉBIL,[15m] Volumen Creciendo 📈 | [15m] RSI Débil | [15m] MACD Bullish | [15m] Volumen Alto | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 19:14:21.704002,DOGE/USDT,0.1016,29.26,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Volumen Creciendo 📈 | [4h] RSI Débil
+2026-05-22 19:14:23.305171,EDEN/USDT,0.1113,40.83,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 19:14:24.563416,WLD/USDT,0.2692,40.2,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 19:14:25.823266,SAHARA/USDT,0.0331,41.11,3,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish
+2026-05-22 19:14:27.073622,TRX/USDT,0.3623,45.44,28,0,0,,🔴 ❌ DÉBIL,[1h] Acumulación Inteligente 🧠 | [1h] Tendencia Alcista | [4h] Acumulación Inteligente 🧠 | [4h] RSI Bullish | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 19:14:27.817216,ALLO/USDT,0.0887,40.26,13,0,0,,🔴 ❌ DÉBIL,[15m] Volumen Creciendo 📈 | [15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 19:14:28.570099,TAO/USDT,263.6,29.99,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 19:14:30.361000,GENIUS/USDT,0.5967,44.7,3,0,0,,🔴 ❌ DÉBIL,[15m] Volumen Creciendo 📈 | [15m] RSI Débil | [15m] Explosión de Volumen
+2026-05-22 19:14:31.184027,TON/USDT,1.859,27.87,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:14:31.982696,ADA/USDT,0.2431,33.18,-12,0,0,,🔴 ❌ DÉBIL,[15m] Volumen Creciendo 📈 | [15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:14:32.727446,ALT/USDT,0.0079,40.17,22,0,0,,🔴 ❌ DÉBIL,[15m] Volumen Creciendo 📈 | [15m] RSI Débil | [15m] Volumen Alto | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 19:14:33.493754,LINK/USDT,9.397,31.2,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:14:34.252774,FET/USDT,0.1979,39.67,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 19:14:35.011681,FIDA/USDT,0.0343,38.02,13,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 19:14:35.783182,PENGU/USDT,0.0087,26.14,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 19:14:36.541835,INJ/USDT,5.135,43.78,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 19:14:37.295062,UNI/USDT,3.333,25.45,-3,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Volumen Creciendo 📈 | [4h] RSI Débil | [4h] Explosión de Volumen
+2026-05-22 19:14:38.029573,AVAX/USDT,9.158,30.31,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 19:14:38.774321,RENDER/USDT,1.842,30.01,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 19:14:39.522636,ICP/USDT,2.484,36.48,8,0,0,,🔴 ❌ DÉBIL,[15m] Volumen Creciendo 📈 | [15m] RSI Débil | [15m] MACD Bullish | [15m] Explosión de Volumen | [1h] RSI Débil
+2026-05-22 19:14:40.270448,SPK/USDT,0.028,35.39,-3,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:14:41.023602,LTC/USDT,52.72,29.64,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:14:41.774526,PEPE/USDT,0.0,24.82,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:14:42.536811,ASTER/USDT,0.669,35.3,8,0,0,,🔴 ❌ DÉBIL,[15m] Volumen Creciendo 📈 | [15m] RSI Débil | [15m] Explosión de Volumen | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 19:14:43.290371,DASH/USDT,43.44,33.48,17,0,0,,🔴 ❌ DÉBIL,[15m] Volumen Creciendo 📈 | [15m] MACD Bullish | [15m] Explosión de Volumen | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 19:14:44.039200,DOT/USDT,1.257,32.48,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 19:14:44.773730,AAVE/USDT,86.08,37.6,-3,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:14:45.538094,ENA/USDT,0.0997,28.13,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:14:46.279330,HBAR/USDT,0.088,38.28,-12,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil
+2026-05-22 19:14:47.033303,VIRTUAL/USDT,0.7107,32.89,2,0,0,,🔴 ❌ DÉBIL,[15m] Volumen Creciendo 📈 | [15m] RSI Débil | [15m] Volumen Alto | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 19:14:47.782867,PAXG/USDT,4501.7,43.54,12,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [4h] MACD Bullish
+2026-05-22 19:14:48.535821,FIL/USDT,0.962,32.22,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 19:14:49.613489,UTK/USDT,0.008,45.84,22,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 19:14:50.351941,OPG/USDT,0.2217,16.66,-3,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 19:14:51.125207,XAUT/USDT,4497.33,42.07,-3,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [4h] RSI Débil
+2026-05-22 19:24:24.128269,BTC/USDT,75459.99,25.3,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:24:24.872198,ETH/USDT,2067.49,30.11,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:24:25.656028,SOL/USDT,84.5,33.54,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:24:26.418357,NEAR/USDT,2.111,51.11,53,0,0,🔥,🔴 👀 VIGILAR,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Alto
+2026-05-22 19:24:27.191493,XRP/USDT,1.3367,32.1,-3,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:24:27.959451,ZEC/USDT,591.19,27.43,8,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 19:24:28.752652,SUI/USDT,1.0446,30.91,-8,0,0,,🔴 ❌ DÉBIL,[15m] Volumen Creciendo 📈 | [15m] RSI Débil | [1h] RSI Débil
+2026-05-22 19:24:29.519062,BNB/USDT,650.72,39.99,18,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Acumulación Inteligente 🧠 | [4h] MACD Bullish
+2026-05-22 19:24:30.283919,ONDO/USDT,0.3792,32.0,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 19:24:31.047377,DOGE/USDT,0.1016,29.82,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Volumen Creciendo 📈 | [4h] RSI Débil | [4h] Volumen Alto
+2026-05-22 19:24:31.837149,EDEN/USDT,0.1114,40.87,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] Tendencia Alcista
+2026-05-22 19:24:32.600290,WLD/USDT,0.2683,39.49,15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish
+2026-05-22 19:24:34.021601,SAHARA/USDT,0.0334,42.83,8,0,0,,🔴 ❌ DÉBIL,[15m] Sobre EMA20 | [15m] MACD Bullish
+2026-05-22 19:24:35.127732,TRX/USDT,0.3627,48.22,34,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [1h] Acumulación Inteligente 🧠 | [1h] Sobre EMA50 | [1h] Tendencia Alcista | [4h] RSI Bullish
+2026-05-22 19:24:35.881657,ALLO/USDT,0.0893,41.64,10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 19:24:36.659139,TAO/USDT,264.4,31.37,-8,0,0,,🔴 ❌ DÉBIL,[15m] Volumen Creciendo 📈 | [15m] RSI Débil | [1h] RSI Débil
+2026-05-22 19:24:37.729721,GENIUS/USDT,0.5991,45.4,-8,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil
+2026-05-22 19:24:38.999349,TON/USDT,1.865,29.83,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:24:39.762036,ADA/USDT,0.2435,34.29,-12,0,0,,🔴 ❌ DÉBIL,[1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:24:41.003150,ALT/USDT,0.0079,39.7,10,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 19:24:42.087767,LINK/USDT,9.408,32.08,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:24:42.840504,FET/USDT,0.1982,40.28,13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] MACD Bullish
+2026-05-22 19:24:44.085343,FIDA/USDT,0.0349,40.58,32,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 19:24:45.686007,PENGU/USDT,0.0087,27.33,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 19:24:46.442689,UNI/USDT,3.35,28.2,-3,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] Volumen Creciendo 📈 | [4h] RSI Débil | [4h] Explosión de Volumen
+2026-05-22 19:24:47.231742,INJ/USDT,5.157,44.77,18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 19:24:48.471841,AVAX/USDT,9.165,30.73,-3,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 19:24:49.230386,RENDER/USDT,1.852,32.19,2,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 19:24:50.471803,ICP/USDT,2.499,38.82,0,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 19:24:51.554203,DASH/USDT,45.35,49.32,61,0,0,,🟡 👀 VIGILAR,[15m] Volumen Creciendo 📈 | [15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] MACD Bullish | [15m] Explosión de Volumen
+2026-05-22 19:24:52.321929,SPK/USDT,0.028,35.85,7,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:24:53.076633,PEPE/USDT,0.0,27.83,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:24:54.322376,LTC/USDT,52.8,31.81,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:24:55.072394,ASTER/USDT,0.671,37.12,8,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [4h] Tendencia Alcista
+2026-05-22 19:24:56.332394,DOT/USDT,1.256,32.18,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 19:24:57.083154,AAVE/USDT,86.23,38.62,-3,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:24:57.853061,ENA/USDT,0.1001,30.22,-15,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [4h] RSI Débil
+2026-05-22 19:24:58.615394,HBAR/USDT,0.0882,40.05,-5,0,0,,🔴 ❌ DÉBIL,
+2026-05-22 19:24:59.381015,VIRTUAL/USDT,0.7143,34.06,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 19:25:00.157600,PAXG/USDT,4501.7,43.54,12,0,0,,🔴 ❌ DÉBIL,[15m] MACD Bullish | [4h] MACD Bullish
+2026-05-22 19:25:00.930315,FIL/USDT,0.967,34.84,-7,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [1h] RSI Débil | [1h] Tendencia Alcista
+2026-05-22 19:25:02.830043,UTK/USDT,0.008,45.84,22,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] MACD Bullish | [4h] Tendencia Alcista
+2026-05-22 19:25:04.197032,OPG/USDT,0.2186,11.27,-3,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [1h] RSI Débil
+2026-05-22 19:25:05.205479,XAUT/USDT,4497.31,42.06,-3,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] MACD Bullish | [4h] RSI Débil
+2026-05-22 19:37:08.635476,BTC/USDT,75500.0,26.47,-17,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil
+2026-05-22 19:37:09.383101,ETH/USDT,2068.51,30.84,-13,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil | [4h] Tendencia Débil
+2026-05-22 19:37:10.160448,SOL/USDT,84.63,35.31,-10,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:37:10.921289,NEAR/USDT,2.091,48.25,56,0,0,🔥,🔴 👀 VIGILAR,[15m] Acumulación Inteligente 🧠 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista
+2026-05-22 19:37:11.676955,ZEC/USDT,594.92,30.82,17,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil
+2026-05-22 19:37:12.444010,XRP/USDT,1.3388,34.92,-3,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil
+2026-05-22 19:37:13.214817,SUI/USDT,1.0458,31.49,-13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:37:13.983153,BNB/USDT,651.31,41.29,25,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] Acumulación Inteligente 🧠
+2026-05-22 19:37:14.767352,ONDO/USDT,0.3832,34.62,0,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Alcista 📈
+2026-05-22 19:37:15.530550,DOGE/USDT,0.1017,31.1,-17,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Volumen Creciendo 📈 | [4h] RSI Débil
+2026-05-22 19:37:16.328381,EDEN/USDT,0.1121,41.36,28,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 19:37:17.106618,WLD/USDT,0.2693,40.29,25,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 19:37:17.856309,SAHARA/USDT,0.0332,41.92,-7,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:37:18.933915,TRX/USDT,0.3628,48.87,49,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] Acumulación Inteligente 🧠 | [1h] Sobre EMA50
+2026-05-22 19:37:19.683185,ALLO/USDT,0.0896,42.31,20,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] Sobre EMA50 | [4h] Tendencia Alcista 📈
+2026-05-22 19:37:20.775955,TAO/USDT,264.3,31.17,-22,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:37:21.843108,GENIUS/USDT,0.5956,44.38,-18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:37:22.920404,ADA/USDT,0.2438,35.58,-13,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil | [4h] Tendencia Débil
+2026-05-22 19:37:24.018252,TON/USDT,1.865,29.83,-17,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil
+2026-05-22 19:37:25.098773,ALT/USDT,0.008,41.52,37,0,0,,🔴 ❌ DÉBIL,[15m] Volumen Creciendo 📈 | [15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista
+2026-05-22 19:37:25.841208,LINK/USDT,9.42,33.17,-17,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil
+2026-05-22 19:37:26.925128,FET/USDT,0.2006,44.75,30,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista
+2026-05-22 19:37:28.021933,FIDA/USDT,0.0349,40.31,28,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] Sobre EMA20 | [4h] Sobre EMA50
+2026-05-22 19:37:29.119994,PENGU/USDT,0.0087,29.14,-8,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Alcista 📈 | [4h] Tendencia Alcista
+2026-05-22 19:37:29.885247,UNI/USDT,3.366,30.62,-13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Volumen Creciendo 📈 | [4h] RSI Débil
+2026-05-22 19:37:30.990870,INJ/USDT,5.222,47.99,38,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 19:37:31.746980,AVAX/USDT,9.175,31.72,-13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:37:32.505206,RENDER/USDT,1.856,33.28,0,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Alcista 📈
+2026-05-22 19:37:33.590599,DASH/USDT,45.14,47.96,38,0,0,,🔴 ❌ DÉBIL,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Débil | [15m] MACD Bullish | [15m] Momentum Confirmado 🔥
+2026-05-22 19:37:34.677982,ICP/USDT,2.496,38.36,-10,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:37:35.774983,PEPE/USDT,0.0,27.83,-17,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil
+2026-05-22 19:37:36.543213,SPK/USDT,0.0281,38.19,0,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil
+2026-05-22 19:37:37.300402,LTC/USDT,52.85,33.1,-25,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil | [4h] Tendencia Débil
+2026-05-22 19:37:38.050960,ASTER/USDT,0.672,38.24,7,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Alcista 📈
+2026-05-22 19:37:38.795710,AAVE/USDT,86.13,37.93,-13,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil | [4h] Tendencia Débil
+2026-05-22 19:37:39.868427,DOT/USDT,1.256,32.18,-8,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [1h] RSI Débil | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] Tendencia Débil
+2026-05-22 19:37:40.617999,ENA/USDT,0.1001,30.22,-17,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil
+2026-05-22 19:37:41.375211,HBAR/USDT,0.0883,40.52,-15,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:37:42.125618,VIRTUAL/USDT,0.7146,34.22,0,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista
+2026-05-22 19:37:42.902248,PAXG/USDT,4503.86,44.93,12,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:37:43.650147,FIL/USDT,0.968,35.47,0,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista
+2026-05-22 19:37:44.392720,UTK/USDT,0.008,45.84,28,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] Sobre EMA50
+2026-05-22 19:37:45.123191,OPG/USDT,0.2202,12.41,-13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:37:46.212318,XAUT/USDT,4499.53,43.46,7,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] Tendencia Débil | [4h] Tendencia Débil | [4h] MACD Bullish
+2026-05-22 19:55:09.414197,BTC/USDT,75480.33,25.9,-17,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil
+2026-05-22 19:55:10.168716,ETH/USDT,2069.03,31.21,-13,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil | [4h] Tendencia Débil
+2026-05-22 19:55:10.949233,SOL/USDT,84.59,34.78,-13,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil | [4h] Tendencia Débil
+2026-05-22 19:55:11.714082,NEAR/USDT,2.089,47.98,56,0,0,🔥,🔴 👀 VIGILAR,[15m] Acumulación Inteligente 🧠 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] Sobre EMA50 | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista
+2026-05-22 19:55:12.466932,ZEC/USDT,594.52,30.47,17,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil
+2026-05-22 19:55:13.233749,XRP/USDT,1.3382,34.14,-8,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil
+2026-05-22 19:55:14.000348,SUI/USDT,1.0445,30.88,-13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:55:14.760586,BNB/USDT,650.45,39.53,17,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] Acumulación Inteligente 🧠
+2026-05-22 19:55:15.534133,ONDO/USDT,0.3838,35.05,0,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Alcista 📈
+2026-05-22 19:55:16.288612,DOGE/USDT,0.1018,31.63,-17,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Volumen Creciendo 📈 | [4h] RSI Débil
+2026-05-22 19:55:17.061612,EDEN/USDT,0.1113,40.83,25,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] Sobre EMA20
+2026-05-22 19:55:17.841201,WLD/USDT,0.2703,41.11,31,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] RSI Bullish | [4h] Sobre EMA20
+2026-05-22 19:55:18.591518,SAHARA/USDT,0.0331,40.99,-7,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:55:20.179424,TRX/USDT,0.3628,48.87,49,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] Acumulación Inteligente 🧠 | [1h] Sobre EMA50
+2026-05-22 19:55:20.932450,ALLO/USDT,0.0892,41.42,17,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] Tendencia Alcista 📈 | [4h] MACD Bullish
+2026-05-22 19:55:22.021285,TAO/USDT,264.4,31.37,-13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:55:22.759481,GENIUS/USDT,0.5966,44.67,-18,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:55:24.350542,ADA/USDT,0.2438,35.58,-13,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil | [4h] Tendencia Débil
+2026-05-22 19:55:25.097303,TON/USDT,1.867,30.45,-13,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil | [4h] Tendencia Débil
+2026-05-22 19:55:26.342816,ALT/USDT,0.0079,40.47,28,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] Sobre EMA50
+2026-05-22 19:55:27.096186,LINK/USDT,9.417,32.9,-17,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil
+2026-05-22 19:55:28.169281,FET/USDT,0.2004,44.4,30,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista
+2026-05-22 19:55:29.418929,FIDA/USDT,0.0348,39.91,25,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] Sobre EMA20
+2026-05-22 19:55:30.188927,PENGU/USDT,0.0087,30.21,0,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Alcista 📈
+2026-05-22 19:55:31.270924,UNI/USDT,3.365,30.47,-13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Volumen Creciendo 📈 | [4h] RSI Débil
+2026-05-22 19:55:32.039672,INJ/USDT,5.224,48.09,43,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Tendencia Débil | [1h] Sobre EMA50 | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] RSI Bullish
+2026-05-22 19:55:33.292887,AVAX/USDT,9.181,32.52,-13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:55:34.048091,RENDER/USDT,1.855,33.01,0,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Alcista 📈
+2026-05-22 19:55:34.797164,DASH/USDT,45.22,48.49,46,0,0,,🔴 ❌ DÉBIL,[15m] RSI Bullish | [15m] Sobre EMA20 | [15m] Sobre EMA50 | [15m] Tendencia Débil | [15m] MACD Bullish | [15m] Momentum Confirmado 🔥
+2026-05-22 19:55:35.567826,ICP/USDT,2.498,38.67,-10,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:55:36.328609,PEPE/USDT,0.0,27.83,-17,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil
+2026-05-22 19:55:37.091931,SPK/USDT,0.0282,39.51,0,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil
+2026-05-22 19:55:38.186410,LTC/USDT,52.87,33.6,-13,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil | [4h] Tendencia Débil
+2026-05-22 19:55:39.446484,ASTER/USDT,0.672,38.24,7,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] Volumen Creciendo 📈 | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Alcista 📈
+2026-05-22 19:55:40.699616,AAVE/USDT,86.09,37.67,-13,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil | [4h] Tendencia Débil
+2026-05-22 19:55:41.460030,DOT/USDT,1.255,31.88,-8,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [1h] RSI Débil | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] Tendencia Débil
+2026-05-22 19:55:42.215665,ENA/USDT,0.1,29.62,-17,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] RSI Débil
+2026-05-22 19:55:42.958287,HBAR/USDT,0.0883,41.1,-7,0,0,,🔴 ❌ DÉBIL,[15m] Tendencia Débil | [15m] MACD Bullish | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:55:43.707364,VIRTUAL/USDT,0.7143,34.06,0,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista
+2026-05-22 19:55:44.465869,PAXG/USDT,4505.0,45.64,17,0,0,,🔴 ❌ DÉBIL,[15m] Acumulación Inteligente 🧠 | [15m] Sobre EMA20 | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] Acumulación Inteligente 🧠 | [1h] Tendencia Débil
+2026-05-22 19:55:45.216898,FIL/USDT,0.968,35.47,0,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista
+2026-05-22 19:55:45.958226,UTK/USDT,0.008,45.84,28,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] Tendencia Alcista 📈 | [1h] Tendencia Alcista | [4h] Sobre EMA50
+2026-05-22 19:55:46.696900,OPG/USDT,0.2184,11.19,-13,0,0,,🔴 ❌ DÉBIL,[15m] RSI Débil | [15m] Tendencia Débil | [15m] MACD Bullish | [1h] RSI Débil | [1h] Tendencia Débil | [4h] Tendencia Débil
+2026-05-22 19:55:47.469902,XAUT/USDT,4502.1,45.11,20,0,0,,🔴 ❌ DÉBIL,[15m] Volumen Creciendo 📈 | [15m] Sobre EMA20 | [15m] Tendencia Débil | [15m] MACD Bullish | [15m] Volumen Alto | [1h] Acumulación Inteligente 🧠

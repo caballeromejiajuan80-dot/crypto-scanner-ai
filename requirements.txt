@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+ccxt
+numpy
+ta
