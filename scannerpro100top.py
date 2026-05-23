@@ -19,7 +19,9 @@ LIMIT = 120
 
 TIMEFRAMES = ['15m', '1h', '4h']
 
-exchange = ccxt.binance()
+exchange = ccxt.binance({
+    'enableRateLimit': True
+})
 
 
 markets = exchange.load_markets()
