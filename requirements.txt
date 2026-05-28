@@ -1,6 +1,7 @@
 streamlit
 pandas
-plotly
-ccxt
 numpy
+ccxt
 ta
+plotly
+streamlit-autorefresh
